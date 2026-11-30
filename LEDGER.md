@@ -54,6 +54,8 @@ Units: 1 Neki = 1 rupee of work at market price (what a competent mid-level free
 | 46 | 2026-11-30 | Kamal Khatwani | Work (99%) on #41: Founderbot keeps a project on its stage, with no command to type | 2,673 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
 | 47 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #42: Three Founderbot skills become one /founderbot plugin | 27 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
 | 48 | 2026-11-30 | Kamal Khatwani | Work (99%) on #42: Three Founderbot skills become one /founderbot plugin | 2,673 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
+| 49 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #43: Founderbot's Validation stage, written as a file a founder can check | 18 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
+| 50 | 2026-11-30 | Kamal Khatwani | Work (99%) on #43: Founderbot's Validation stage, written as a file a founder can check | 1,782 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
 
 ## Row 2 breakdown (rate card v2, 2026-10-11)
 
