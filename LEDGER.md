@@ -44,6 +44,8 @@ Units: 1 Neki = 1 rupee of work at market price (what a competent mid-level free
 | 36 | 2026-11-13 | Kamal Khatwani (via Claude) | Work (99%) on #33: Find 20 hot leads for GoStock to test lead-first distribution | 2,673 | provisional | https://github.com/kamal0808/founderbot/pull/18 |
 | 37 | 2026-11-15 | Kamal Khatwani | Idea (1%) for #34: Finish the Startup Buildathon India 2026 entry for Founderbot Distribution | 12 | provisional | https://github.com/topc-social/founderbot-tasks/issues/34 |
 | 38 | 2026-11-15 | Kamal Khatwani (via Claude) | Work (99%) on #34: Finish the Startup Buildathon India 2026 entry for Founderbot Distribution | 1,188 | provisional | https://github.com/topc-social/founderbot-tasks/issues/34 |
+| 39 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #30: /founderbot gives any idea direction for the stage it's at | 40 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
+| 40 | 2026-11-30 | Kamal Khatwani | Work (99%) on #30: /founderbot gives any idea direction for the stage it's at | 3,960 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
 
 ## Row 2 breakdown (rate card v2, 2026-10-11)
 
