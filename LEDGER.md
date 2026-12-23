@@ -58,6 +58,8 @@ Units: 1 Neki = 1 rupee of work at market price (what a competent mid-level free
 | 50 | 2026-11-30 | Kamal Khatwani | Work (99%) on #43: Founderbot's Validation stage, written as a file a founder can check | 1,782 | provisional | https://github.com/kamal0808/founderbot/pull/37 |
 | 51 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #35: Put distribution.founderbot.ai back online on Cloudflare, near-zero compute | 27 | provisional | https://github.com/kamal0808/founderbot/pull/33 |
 | 52 | 2026-12-05 | Kamal Khatwani | Work (99%) on #35: Put distribution.founderbot.ai back online on Cloudflare, near-zero compute | 2,673 | provisional | https://github.com/kamal0808/founderbot/pull/33 |
+| 53 | 2026-12-24 | Kamal Khatwani | Idea (1%) for #11: Billmobi shows up on a watch-only Founderbot dashboard (mock data) | 40 | provisional | https://github.com/topc-social/founderbot-tasks/issues/11 |
+| 54 | 2026-12-24 | Kamal Khatwani (via Claude) | Work (99%) on #11: Billmobi shows up on a watch-only Founderbot dashboard (mock data) | 3,960 | provisional | https://github.com/kamal0808/founderbot/pull/36 |
 
 ## Row 2 breakdown (rate card v2, 2026-10-11)
 
